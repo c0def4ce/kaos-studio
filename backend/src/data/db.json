@@ -1,0 +1,38 @@
+{
+  "users": [],
+  "projects": [
+    {
+      "id": "proj_demo_001",
+      "ownerEmail": "demo@kaos.local",
+      "title": "KAOS Police Command Suite",
+      "status": "In Progress",
+      "progress": 72,
+      "framework": "QBOX / OX",
+      "milestones": [
+        {
+          "name": "UI Direction",
+          "done": true
+        },
+        {
+          "name": "Framework Hook-up",
+          "done": true
+        },
+        {
+          "name": "QA + Polish",
+          "done": false
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-03-18",
+          "text": "Refined command menu hierarchy and polished cyber HUD styling."
+        },
+        {
+          "date": "2026-03-16",
+          "text": "Completed garage builder integration pass and permissions cleanup."
+        }
+      ]
+    }
+  ],
+  "messages": []
+}

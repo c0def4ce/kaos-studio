@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KAOS Studio V10 | Platform-grade FiveM Development</title>
+  <meta name="description" content="KAOS Studio V10 — elite cyber-trance FiveM development site with showcase portfolio, product matrix, cinematic motion and premium conversion-focused presentation." />
+  <meta name="theme-color" content="#060814" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="site-loader" id="siteLoader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-line"></div>
+      <div class="loader-copy">
+        <span>KAOS INITIALIZING</span>
+        <strong>Studio V10</strong>
+      </div>
+    </div>
+  </div>
+
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="scroll-progress"><span id="scrollProgress"></span></div>
+
+  <div class="section-dock" id="sectionDock">
+    <a href="#top" data-label="Top" class="active"></a>
+    <a href="#services" data-label="Services"></a>
+    <a href="#portfolio" data-label="Portfolio"></a>
+    <a href="#case-study" data-label="Case Study"></a>
+    <a href="#matrix" data-label="Matrix"></a>
+    <a href="#store" data-label="Store"></a>
+    <a href="#portal" data-label="Portal"></a>
+    <a href="#contact" data-label="Contact"></a>
+  </div>
+
+  <div class="animated-bg">
+    <span class="aurora aurora-a"></span>
+    <span class="aurora aurora-b"></span>
+    <span class="aurora aurora-c"></span>
+    <span class="grid"></span>
+    <span class="stars"></span>
+  </div>
+
+  <div class="site-shell">
+    <header class="topbar">
+      <a href="#top" class="brand">
+        <span class="brand-mark"></span>
+        <span class="brand-stack">
+          <span class="brand-text">KAOS</span>
+          <span class="brand-sub">Studio V10 / Real AI + Users</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#services">Services</a>
+        <a href="#proof">Proof</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#case-study">Case Study</a>
+        <a href="#matrix">Matrix</a>
+        <a href="#store">Store</a>
+        <a href="#portal">Portal</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <a href="#contact" class="btn btn-ghost desktop-only">Start a build</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-shell reveal panel-glow tilt-card" id="heroTilt">
+          <div class="hero-backdrop"></div>
+          <div class="hero-copy">
+            <p class="eyebrow">Elite FiveM development</p>
+            <h1>Premium systems, cinematic UI and <span class="gradient-shift">KAOS</span>-built experiences.</h1>
+            <p class="lede">
+              Studio V10 pushes harder on authority, product framing and conversion. It feels less like a portfolio site and more like a premium launch surface for a real dev studio.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#portfolio" class="btn btn-primary pulse-btn">See past work</a>
+              <a href="#store" class="btn btn-secondary">Visit store section</a>
+            </div>
+
+            <div class="hero-chips">
+              <span>QBOX / OX</span>
+              <span>NUI / UI systems</span>
+              <span>Jobs + progression</span>
+              <span>Store-ready presentation</span>
+            </div>
+
+            <div class="hero-microstats">
+              <div><strong>Premium UI</strong><span>Cyan / galaxy styling</span></div>
+              <div><strong>Framework-ready</strong><span>QBOX, OX, standalone</span></div>
+              <div><strong>Conversion-built</strong><span>Designed to sell your work</span></div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-panel">
+              <div class="hero-panel-copy">
+                <p class="mini-label">CYBERNETIC ONI / CYAN GALAXY</p>
+                <h2>State-of-the-art cyber atmosphere.</h2>
+                <p>Layered neon composition, floating oni presence, cinematic glow and a hero section designed to feel like a product launch.</p>
+              </div>
+              <div class="hero-orbit hero-orbit-a"></div>
+              <div class="hero-orbit hero-orbit-b"></div>
+              <div class="hero-light hero-light-a"></div>
+              <div class="hero-light hero-light-b"></div>
+              <img src="assets/oni-cyborg.png" alt="Cybernetic oni warrior artwork" class="hero-oni" id="heroOni" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="command-deck reveal panel-glow">
+        <div class="deck-header">
+          <div>
+            <span class="mini-label">COMMAND DECK</span>
+            <h2>Studio-grade visibility at a glance.</h2>
+          </div>
+          <div class="deck-badge">LIVE VISUAL STACK</div>
+        </div>
+        <div class="deck-grid">
+          <article class="deck-card">
+            <strong>Showcase readiness</strong>
+            <div class="meter"><span style="--meter:94%"></span></div>
+            <small>Portfolio, product cards and case study framing.</small>
+          </article>
+          <article class="deck-card">
+            <strong>Store conversion</strong>
+            <div class="meter"><span style="--meter:88%"></span></div>
+            <small>Tebex-style product shelf and value presentation.</small>
+          </article>
+          <article class="deck-card">
+            <strong>Brand identity</strong>
+            <div class="meter"><span style="--meter:96%"></span></div>
+            <small>Cyan pulse system, oni art direction and motion.</small>
+          </article>
+          <article class="deck-card">
+            <strong>Client confidence</strong>
+            <div class="meter"><span style="--meter:91%"></span></div>
+            <small>Process, proof and premium production framing.</small>
+          </article>
+        </div>
+      </section>
+
+      <section class="marquee-band reveal">
+        <div class="marquee-track">
+          <span>QBOX-ready systems</span>
+          <span>Premium cyber UI</span>
+          <span>Admin tooling</span>
+          <span>Storefront releases</span>
+          <span>Commission-ready builds</span>
+          <span>Framework integration</span>
+          <span>QBOX-ready systems</span>
+          <span>Premium cyber UI</span>
+          <span>Admin tooling</span>
+          <span>Storefront releases</span>
+        </div>
+      </section>
+
+      <section class="proof-strip reveal" id="proof">
+        <article class="proof-card panel-glow hover-lift">
+          <strong>50+ system concepts</strong>
+          <span>Built across UI, admin, gameplay and framework tooling.</span>
+        </article>
+        <article class="proof-card panel-glow hover-lift">
+          <strong>Optimized for live servers</strong>
+          <span>Structured around QBOX, OX and production-facing workflows.</span>
+        </article>
+        <article class="proof-card panel-glow hover-lift">
+          <strong>Designed to convert</strong>
+          <span>Showcase-first presentation for commissions and Tebex sales.</span>
+        </article>
+      </section>
+
+      <section class="section-head reveal" id="services">
+        <p class="eyebrow">Services</p>
+        <h2>Development that feels premium in-game and authoritative on the storefront.</h2>
+        <p class="section-copy">From script systems to HTML5 UI, KAOS blends cyber visuals, clean framework structure and conversion-focused presentation.</p>
+      </section>
+
+      <section class="service-grid">
+        <article class="service-card reveal panel-glow hover-lift">
+          <p class="service-num">01</p>
+          <h3>Custom FiveM Systems</h3>
+          <p>Police, EMS, criminal gameplay, jobs, crafting, admin tooling and immersive world-connected interactions.</p>
+        </article>
+        <article class="service-card reveal panel-glow hover-lift">
+          <p class="service-num">02</p>
+          <h3>Responsive NUI</h3>
+          <p>Menus, dashboards, selectors, management panels and branded interfaces that hold up on every resolution.</p>
+        </article>
+        <article class="service-card reveal panel-glow hover-lift">
+          <p class="service-num">03</p>
+          <h3>Framework Integration</h3>
+          <p>QBOX, OX, standalone logic and expandable architecture with production-minded structure.</p>
+        </article>
+      </section>
+
+      <section class="portfolio-section" id="portfolio">
+        <div class="section-head reveal">
+          <p class="eyebrow">Interactive portfolio</p>
+          <h2>Past work in motion.</h2>
+          <p class="section-copy">Filter by category, let the reel autoplay, hover for project context, or open full-size modal previews with a blur-backed focus state.</p>
+        </div>
+
+        <div class="portfolio-toolbar reveal">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="hud">HUD</button>
+          <button class="filter-btn" data-filter="admin">Admin</button>
+          <button class="filter-btn" data-filter="systems">Systems</button>
+          <button class="filter-btn" data-filter="ui">UI Panels</button>
+        </div>
+
+        <div class="slideshow-wrap reveal panel-glow">
+          <div class="slideshow-frame" id="slideshowFrame">
+            <img id="slideshowImage" src="portfolio/Screenshot 2026-03-13 144511.png" alt="KAOS portfolio preview" />
+            <div class="slideshow-glitch"></div>
+            <div class="slide-overlay-copy">
+              <span class="mini-label">Featured work</span>
+              <strong id="slideshowTitle">Screenshot 2026-03-13 144511.png</strong>
+              <small id="slideshowCategory">Systems</small>
+            </div>
+          </div>
+          <div class="slideshow-meta">
+            <div>
+              <p class="mini-label">LIVE PORTFOLIO REEL</p>
+              <h3 id="slideshowMetaTitle">Screenshot 2026-03-13 144511.png</h3>
+            </div>
+            <div class="slideshow-controls">
+              <button type="button" class="slide-btn" id="prevSlide" aria-label="Previous slide">‹</button>
+              <button type="button" class="slide-btn" id="nextSlide" aria-label="Next slide">›</button>
+            </div>
+          </div>
+          <div class="slide-progress"><span id="slideProgressBar"></span></div>
+          <div class="thumb-row" id="thumbRow"></div>
+        </div>
+
+        <div class="portfolio-grid" id="portfolioGrid">
+          
+          <article class="portfolio-card reveal panel-glow hover-lift" data-category="hud">
+            <div class="portfolio-card-media">
+              <img class="portfolio-card-image" src="portfolio/Screenshot 2026-03-13 144511.png" alt="Screenshot 2026-03-13 144511" />
+              <div class="portfolio-hover">
+                <span class="mini-label">HUD</span>
+                <strong>Screenshot 2026-03-13 144511</strong>
+                <p>Production preview with cyber-styled presentation and framework-ready implementation.</p>
+              </div>
+            </div>
+            <div class="portfolio-card-body">
+              <h3>Screenshot 2026-03-13 144511</h3>
+              <p>HUD layout, vitals and overlay polish.</p>
+              <button class="text-link modal-open" data-title="Screenshot 2026-03-13 144511" data-image="portfolio/Screenshot 2026-03-13 144511.png" data-copy="HUD layout, vitals and overlay polish.">Open preview</button>
+            </div>
+          </article>
+          <article class="portfolio-card reveal panel-glow hover-lift" data-category="hud">
+            <div class="portfolio-card-media">
+              <img class="portfolio-card-image" src="portfolio/Screenshot 2026-03-14 042341.png" alt="Screenshot 2026-03-14 042341" />
+              <div class="portfolio-hover">
+                <span class="mini-label">HUD</span>
+                <strong>Screenshot 2026-03-14 042341</strong>
+                <p>Production preview with cyber-styled presentation and framework-ready implementation.</p>
+              </div>
+            </div>
+            <div class="portfolio-card-body">
+              <h3>Screenshot 2026-03-14 042341</h3>
+              <p>HUD layout, vitals and overlay polish.</p>
+              <button class="text-link modal-open" data-title="Screenshot 2026-03-14 042341" data-image="portfolio/Screenshot 2026-03-14 042341.png" data-copy="HUD layout, vitals and overlay polish.">Open preview</button>
+            </div>
+          </article>
+          <article class="portfolio-card reveal panel-glow hover-lift" data-category="hud">
+            <div class="portfolio-card-media">
+              <img class="portfolio-card-image" src="portfolio/Screenshot 2026-03-14 145156.png" alt="Screenshot 2026-03-14 145156" />
+              <div class="portfolio-hover">
+                <span class="mini-label">HUD</span>
+                <strong>Screenshot 2026-03-14 145156</strong>
+                <p>Production preview with cyber-styled presentation and framework-ready implementation.</p>
+              </div>
+            </div>
+            <div class="portfolio-card-body">
+              <h3>Screenshot 2026-03-14 145156</h3>
+              <p>HUD layout, vitals and overlay polish.</p>
+              <button class="text-link modal-open" data-title="Screenshot 2026-03-14 145156" data-image="portfolio/Screenshot 2026-03-14 145156.png" data-copy="HUD layout, vitals and overlay polish.">Open preview</button>
+            </div>
+          </article>
+          <article class="portfolio-card reveal panel-glow hover-lift" data-category="admin">
+            <div class="portfolio-card-media">
+              <img class="portfolio-card-image" src="portfolio/Screenshot 2026-03-14 154104.png" alt="Screenshot 2026-03-14 154104" />
+              <div class="portfolio-hover">
+                <span class="mini-label">ADMIN</span>
+                <strong>Screenshot 2026-03-14 154104</strong>
+                <p>Production preview with cyber-styled presentation and framework-ready implementation.</p>
+              </div>
+            </div>
+            <div class="portfolio-card-body">
+              <h3>Screenshot 2026-03-14 154104</h3>
+              <p>Admin tooling, builders and management UI.</p>
+              <button class="text-link modal-open" data-title="Screenshot 2026-03-14 154104" data-image="portfolio/Screenshot 2026-03-14 154104.png" data-copy="Admin tooling, builders and management UI.">Open preview</button>
+            </div>
+          </article>
+          <article class="portfolio-card reveal panel-glow hover-lift" data-category="admin">
+            <div class="portfolio-card-media">
+              <img class="portfolio-card-image" src="portfolio/Screenshot 2026-03-14 195624.png" alt="Screenshot 2026-03-14 195624" />
+              <div class="portfolio-hover">
+                <span class="mini-label">ADMIN</span>
+                <strong>Screenshot 2026-03-14 195624</strong>
+                <p>Production preview with cyber-styled presentation and framework-ready implementation.</p>
+              </div>
+            </div>
+            <div class="portfolio-card-body">
+              <h3>Screenshot 2026-03-14 195624</h3>
+              <p>Admin tooling, builders and management UI.</p>
+              <button class="text-link modal-open" data-title="Screenshot 2026-03-14 195624" data-image="portfolio/Screenshot 2026-03-14 195624.png" data-copy="Admin tooling, builders and management UI.">Open preview</button>
+            </div>
+          </article>
+          <article class="portfolio-card reveal panel-glow hover-lift" data-category="admin">
+            <div class="portfolio-card-media">
+              <img class="portfolio-card-image" src="portfolio/Screenshot 2026-03-14 214004.png" alt="Screenshot 2026-03-14 214004" />
+              <div class="portfolio-hover">
+                <span class="mini-label">ADMIN</span>
+                <strong>Screenshot 2026-03-14 214004</strong>
+                <p>Production preview with cyber-styled presentation and framework-ready implementation.</p>
+              </div>
+            </div>
+            <div class="portfolio-card-body">
+              <h3>Screenshot 2026-03-14 214004</h3>
+              <p>Admin tooling, builders and management UI.</p>
+              <button class="text-link modal-open" data-title="Screenshot 2026-03-14 214004" data-image="portfolio/Screenshot 2026-03-14 214004.png" data-copy="Admin tooling, builders and management UI.">Open preview</button>
+            </div>
+          </article>
+          <article class="portfolio-card reveal panel-glow hover-lift" data-category="admin">
+            <div class="portfolio-card-media">
+              <img class="portfolio-card-image" src="portfolio/Screenshot 2026-03-14 220238.png" alt="Screenshot 2026-03-14 220238" />
+              <div class="portfolio-hover">
+                <span class="mini-label">ADMIN</span>
+                <strong>Screenshot 2026-03-14 220238</strong>
+                <p>Production preview with cyber-styled presentation and framework-ready implementation.</p>
+              </div>
+            </div>
+            <div class="portfolio-card-body">
+              <h3>Screenshot 2026-03-14 220238</h3>
+              <p>Admin tooling, builders and management UI.</p>
+              <button class="text-link modal-open" data-title="Screenshot 2026-03-14 220238" data-image="portfolio/Screenshot 2026-03-14 220238.png" data-copy="Admin tooling, builders and management UI.">Open preview</button>
+            </div>
+          </article>
+          <article class="portfolio-card reveal panel-glow hover-lift" data-category="systems">
+            <div class="portfolio-card-media">
+              <img class="portfolio-card-image" src="portfolio/Screenshot 2026-03-14 230531.png" alt="Screenshot 2026-03-14 230531" />
+              <div class="portfolio-hover">
+                <span class="mini-label">SYSTEMS</span>
+                <strong>Screenshot 2026-03-14 230531</strong>
+                <p>Production preview with cyber-styled presentation and framework-ready implementation.</p>
+              </div>
+            </div>
+            <div class="portfolio-card-body">
+              <h3>Screenshot 2026-03-14 230531</h3>
+              <p>Gameplay system, reward or property flow.</p>
+              <button class="text-link modal-open" data-title="Screenshot 2026-03-14 230531" data-image="portfolio/Screenshot 2026-03-14 230531.png" data-copy="Gameplay system, reward or property flow.">Open preview</button>
+            </div>
+          </article>
+          <article class="portfolio-card reveal panel-glow hover-lift" data-category="systems">
+            <div class="portfolio-card-media">
+              <img class="portfolio-card-image" src="portfolio/Screenshot 2026-03-15 024858.png" alt="Screenshot 2026-03-15 024858" />
+              <div class="portfolio-hover">
+                <span class="mini-label">SYSTEMS</span>
+                <strong>Screenshot 2026-03-15 024858</strong>
+                <p>Production preview with cyber-styled presentation and framework-ready implementation.</p>
+              </div>
+            </div>
+            <div class="portfolio-card-body">
+              <h3>Screenshot 2026-03-15 024858</h3>
+              <p>Gameplay system, reward or property flow.</p>
+              <button class="text-link modal-open" data-title="Screenshot 2026-03-15 024858" data-image="portfolio/Screenshot 2026-03-15 024858.png" data-copy="Gameplay system, reward or property flow.">Open preview</button>
+            </div>
+          </article>
+          <article class="portfolio-card reveal panel-glow hover-lift" data-category="systems">
+            <div class="portfolio-card-media">
+              <img class="portfolio-card-image" src="portfolio/Screenshot 2026-03-17 142844.png" alt="Screenshot 2026-03-17 142844" />
+              <div class="portfolio-hover">
+                <span class="mini-label">SYSTEMS</span>
+                <strong>Screenshot 2026-03-17 142844</strong>
+                <p>Production preview with cyber-styled presentation and framework-ready implementation.</p>
+              </div>
+            </div>
+            <div class="portfolio-card-body">
+              <h3>Screenshot 2026-03-17 142844</h3>
+              <p>Gameplay system, reward or property flow.</p>
+              <button class="text-link modal-open" data-title="Screenshot 2026-03-17 142844" data-image="portfolio/Screenshot 2026-03-17 142844.png" data-copy="Gameplay system, reward or property flow.">Open preview</button>
+            </div>
+          </article>
+          <article class="portfolio-card reveal panel-glow hover-lift" data-category="ui">
+            <div class="portfolio-card-media">
+              <img class="portfolio-card-image" src="portfolio/Screenshot 2026-03-17 142855.png" alt="Screenshot 2026-03-17 142855" />
+              <div class="portfolio-hover">
+                <span class="mini-label">UI</span>
+                <strong>Screenshot 2026-03-17 142855</strong>
+                <p>Production preview with cyber-styled presentation and framework-ready implementation.</p>
+              </div>
+            </div>
+            <div class="portfolio-card-body">
+              <h3>Screenshot 2026-03-17 142855</h3>
+              <p>Panel and interaction layout showcase.</p>
+              <button class="text-link modal-open" data-title="Screenshot 2026-03-17 142855" data-image="portfolio/Screenshot 2026-03-17 142855.png" data-copy="Panel and interaction layout showcase.">Open preview</button>
+            </div>
+          </article>
+          <article class="portfolio-card reveal panel-glow hover-lift" data-category="ui">
+            <div class="portfolio-card-media">
+              <img class="portfolio-card-image" src="portfolio/Screenshot 2026-03-17 142903.png" alt="Screenshot 2026-03-17 142903" />
+              <div class="portfolio-hover">
+                <span class="mini-label">UI</span>
+                <strong>Screenshot 2026-03-17 142903</strong>
+                <p>Production preview with cyber-styled presentation and framework-ready implementation.</p>
+              </div>
+            </div>
+            <div class="portfolio-card-body">
+              <h3>Screenshot 2026-03-17 142903</h3>
+              <p>Panel and interaction layout showcase.</p>
+              <button class="text-link modal-open" data-title="Screenshot 2026-03-17 142903" data-image="portfolio/Screenshot 2026-03-17 142903.png" data-copy="Panel and interaction layout showcase.">Open preview</button>
+            </div>
+          </article>
+          <article class="portfolio-card reveal panel-glow hover-lift" data-category="ui">
+            <div class="portfolio-card-media">
+              <img class="portfolio-card-image" src="portfolio/Screenshot 2026-03-17 145019.png" alt="Screenshot 2026-03-17 145019" />
+              <div class="portfolio-hover">
+                <span class="mini-label">UI</span>
+                <strong>Screenshot 2026-03-17 145019</strong>
+                <p>Production preview with cyber-styled presentation and framework-ready implementation.</p>
+              </div>
+            </div>
+            <div class="portfolio-card-body">
+              <h3>Screenshot 2026-03-17 145019</h3>
+              <p>Panel and interaction layout showcase.</p>
+              <button class="text-link modal-open" data-title="Screenshot 2026-03-17 145019" data-image="portfolio/Screenshot 2026-03-17 145019.png" data-copy="Panel and interaction layout showcase.">Open preview</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="case-study-section" id="case-study">
+        <div class="section-head reveal">
+          <p class="eyebrow">Featured case study</p>
+          <h2>How a premium admin / system build should read on a sales page.</h2>
+        </div>
+
+        <div class="case-study-card reveal panel-glow">
+          <div class="case-study-copy">
+            <span class="mini-label">KAOS Admin Ecosystem</span>
+            <h3>Unified control panels, world tools and visual consistency across multiple systems.</h3>
+            <p>The strongest premium systems are not just functional — they feel coherent. This case-study block frames your work like a flagship release, not a random screenshot set.</p>
+            <div class="case-study-points">
+              <div><strong>Problem</strong><span>Fragmented admin flows and inconsistent interface quality.</span></div>
+              <div><strong>Approach</strong><span>Merge dashboards, builders and management layers into a cohesive visual language.</span></div>
+              <div><strong>Result</strong><span>A system that looks premium, sells better and feels more complete to end users.</span></div>
+            </div>
+          </div>
+          <div class="case-study-stack">
+            <img src="portfolio/Screenshot 2026-03-17 142855.png" alt="Featured KAOS case study preview" />
+            <div class="case-study-mini-grid">
+              <article><strong>Visual polish</strong><span>Cyan pulse borders, layered panels, controlled motion.</span></article>
+              <article><strong>User confidence</strong><span>Cleaner workflows, more convincing production value.</span></article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="matrix-section" id="matrix">
+        <div class="section-head reveal">
+          <p class="eyebrow">Package matrix</p>
+          <h2>Make the offer structure feel clearer and more premium.</h2>
+        </div>
+
+        <div class="matrix-card reveal panel-glow">
+          <div class="matrix-table">
+            <div class="matrix-head">Feature</div>
+            <div class="matrix-head">Launch</div>
+            <div class="matrix-head featured-col">Growth</div>
+            <div class="matrix-head">Studio</div>
+
+            <div class="matrix-cell feature">Custom UI</div>
+            <div class="matrix-cell">Basic</div>
+            <div class="matrix-cell featured-col">Advanced</div>
+            <div class="matrix-cell">Elite</div>
+
+            <div class="matrix-cell feature">Framework hooks</div>
+            <div class="matrix-cell">Core</div>
+            <div class="matrix-cell featured-col">Deep</div>
+            <div class="matrix-cell">Full stack</div>
+
+            <div class="matrix-cell feature">Revision rounds</div>
+            <div class="matrix-cell">1</div>
+            <div class="matrix-cell featured-col">2</div>
+            <div class="matrix-cell">Custom</div>
+
+            <div class="matrix-cell feature">Store readiness</div>
+            <div class="matrix-cell">Optional</div>
+            <div class="matrix-cell featured-col">Included</div>
+            <div class="matrix-cell">Included</div>
+
+            <div class="matrix-cell feature">Best for</div>
+            <div class="matrix-cell">Single release</div>
+            <div class="matrix-cell featured-col">Growing servers</div>
+            <div class="matrix-cell">Full studio identity</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="process-section" id="process">
+        <div class="section-head reveal">
+          <p class="eyebrow">How KAOS works</p>
+          <h2>Built to reduce hesitation and increase delivery confidence.</h2>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-card reveal panel-glow hover-lift">
+            <span>01</span>
+            <h3>Consult + direction</h3>
+            <p>Define the gameplay goal, visual direction, framework requirements and player flow before building starts.</p>
+          </article>
+          <article class="process-card reveal panel-glow hover-lift">
+            <span>02</span>
+            <h3>UI + system build</h3>
+            <p>Develop interface, framework logic and interactions with a polished cyber presentation from the outset.</p>
+          </article>
+          <article class="process-card reveal panel-glow hover-lift">
+            <span>03</span>
+            <h3>Integration + polish</h3>
+            <p>Refine spacing, motion, responsiveness and server fit so the final resource feels premium and usable.</p>
+          </article>
+          <article class="process-card reveal panel-glow hover-lift">
+            <span>04</span>
+            <h3>Delivery + support</h3>
+            <p>Hand over a showcase-ready build prepared for live deployment, sales pages or continued iteration.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="store-section" id="store">
+        <div class="api-banner reveal panel-glow">
+          <div>
+            <span class="mini-label">V6 FULL BACKEND</span>
+            <h3>Live Tebex integration ready</h3>
+            <p>This version can load real Tebex listings from the backend when your environment variables are configured.</p>
+          </div>
+          <button class="btn btn-secondary" id="refreshStoreBtn" type="button">Refresh store data</button>
+        </div>
+        <div class="section-head reveal">
+          <p class="eyebrow">Tebex-style storefront</p>
+          <h2>Make the store section feel like a product shelf, not a placeholder block.</h2>
+        </div>
+
+        <div class="store-showcase">
+          <article class="store-card reveal panel-glow hover-lift">
+            <span class="store-tag">Most Popular</span>
+            <h3>KAOS Police System</h3>
+            <p class="store-price">£29.99</p>
+            <p>UI included, QBOX-ready, premium interactions and structured police workflow.</p>
+            <ul>
+              <li>Plug & play structure</li>
+              <li>Cyber-styled interface</li>
+              <li>Expandable framework logic</li>
+            </ul>
+            <a href="#" class="btn btn-primary">View on Tebex</a>
+          </article>
+
+          <article class="store-card reveal panel-glow hover-lift">
+            <span class="store-tag">Featured</span>
+            <h3>KAOS HUD Suite</h3>
+            <p class="store-price">£19.99</p>
+            <p>Cyan / galaxy HUD with overlay controls, settings flow and sharp in-game readability.</p>
+            <ul>
+              <li>Vitals + stat presentation</li>
+              <li>Settings panel</li>
+              <li>Visual brand cohesion</li>
+            </ul>
+            <a href="#" class="btn btn-secondary">Preview product</a>
+          </article>
+
+          <article class="store-card reveal panel-glow hover-lift">
+            <span class="store-tag">Release</span>
+            <h3>KAOS Garage Builder</h3>
+            <p class="store-price">£24.99</p>
+            <p>Management-driven garage placement, admin flow and builder UI styled for premium servers.</p>
+            <ul>
+              <li>Admin tooling</li>
+              <li>Management-friendly UI</li>
+              <li>Ready for expansion</li>
+            </ul>
+            <a href="#" class="btn btn-secondary">Latest release</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="faq-section">
+        <div class="section-head reveal">
+          <p class="eyebrow">FAQ</p>
+          <h2>Confidence-building answers for commissions and product buyers.</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item reveal panel-glow" open>
+            <summary>Can KAOS build for QBOX and OX-based servers?</summary>
+            <p>Yes. The site presentation and offer structure are centered around QBOX and OX workflows, while still leaving room for standalone adaptation.</p>
+          </details>
+          <details class="faq-item reveal panel-glow">
+            <summary>Can this site be connected to a real Tebex store later?</summary>
+            <p>Yes. The current product shelf is designed as a premium placeholder structure so real URLs, prices and product links can be dropped in cleanly.</p>
+          </details>
+          <details class="faq-item reveal panel-glow">
+            <summary>Can this be turned into a public commercial studio site?</summary>
+            <p>Yes. V4 is already very close to that. The main remaining step is wiring in your real business links, contact endpoint and final branded copy.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="testimonial-band reveal">
+        <div class="testimonial-track">
+          <div class="testimonial-pill">“Looks like a premium product before anyone even clicks the screenshots.”</div>
+          <div class="testimonial-pill">“The presentation now feels expensive, which makes the systems feel more valuable.”</div>
+          <div class="testimonial-pill">“Exactly the kind of storefront quality that helps convert Tebex buyers.”</div>
+          <div class="testimonial-pill">“Looks like a premium product before anyone even clicks the screenshots.”</div>
+          <div class="testimonial-pill">“The presentation now feels expensive, which makes the systems feel more valuable.”</div>
+          <div class="testimonial-pill">“Exactly the kind of storefront quality that helps convert Tebex buyers.”</div>
+        </div>
+      </section>
+
+      <section class="oni-banner reveal panel-glow">
+        <div class="oni-copy">
+          <p class="eyebrow">Cybernetic oni direction</p>
+          <h2>Flashy. Technological. Development-driven.</h2>
+          <p>Studio V10 leans harder into signature cyan pulse borders, layered glow, controlled motion and cyber-oni identity across every major section.</p>
+        </div>
+        <img src="assets/oni-cyborg.png" alt="Cybernetic oni swordsman" class="oni-banner-image" />
+      </section>
+
+      
+      <section class="platform-section" id="platform">
+        <div class="section-head reveal">
+          <p class="eyebrow">Studio platform</p>
+          <h2>More than a website — a premium delivery surface.</h2>
+          <p class="section-copy">V7 introduces a platform-style layer: client portal preview, release tracking, roadmap framing and a stronger sense of long-term studio infrastructure.</p>
+        </div>
+
+        <div class="platform-grid">
+          <article class="platform-card reveal panel-glow hover-lift">
+            <span class="mini-label">CLIENT PORTAL</span>
+            <h3>Project overview dashboard</h3>
+            <p>Let clients track current phase, milestone status, revision rounds and delivery targets from one clean interface.</p>
+            <div class="platform-ui">
+              <div class="platform-ui-top">
+                <strong>KAOS / Project Nexus</strong>
+                <span>Active build</span>
+              </div>
+              <div class="platform-ui-list">
+                <div><span>UI direction</span><b>Approved</b></div>
+                <div><span>Framework hook-up</span><b>In progress</b></div>
+                <div><span>QA + polish</span><b>Queued</b></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="platform-card reveal panel-glow hover-lift">
+            <span class="mini-label">CHANGELOG</span>
+            <h3>Release visibility</h3>
+            <p>Show clients and customers exactly what changed, what was refined and what shipped in each update.</p>
+            <div class="changelog-list">
+              <div><b>v2.4.0</b><span>Interaction flow refined, admin panel pass, UI polish.</span></div>
+              <div><b>v2.3.1</b><span>Framework fixes, state cleanup, inventory handling updates.</span></div>
+              <div><b>v2.3.0</b><span>Initial builder release and Tebex-facing storefront prep.</span></div>
+            </div>
+          </article>
+
+          <article class="platform-card reveal panel-glow hover-lift">
+            <span class="mini-label">ROADMAP</span>
+            <h3>Future-forward product framing</h3>
+            <p>Use roadmap presentation to show buyers that your products are actively evolving and worth investing in.</p>
+            <div class="roadmap-steps">
+              <div><i></i><span>Expanded admin control layers</span></div>
+              <div><i></i><span>New police/EMS premium packs</span></div>
+              <div><i></i><span>Client dashboard and live update feed</span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="timeline-section">
+        <div class="section-head reveal">
+          <p class="eyebrow">Release timeline</p>
+          <h2>Position your studio like an evolving product ecosystem.</h2>
+        </div>
+
+        <div class="timeline-band reveal panel-glow">
+          <div class="timeline-node done"><span>Q1</span><small>Foundation</small></div>
+          <div class="timeline-line"></div>
+          <div class="timeline-node active"><span>Q2</span><small>Storefront growth</small></div>
+          <div class="timeline-line"></div>
+          <div class="timeline-node"><span>Q3</span><small>Client portal</small></div>
+          <div class="timeline-line"></div>
+          <div class="timeline-node"><span>Q4</span><small>Automation</small></div>
+        </div>
+      </section>
+
+
+      
+      <section class="v10-auth-section" id="portal">
+        <div class="section-head reveal">
+          <p class="eyebrow">Real user system</p>
+          <h2>Client login, dashboard and live studio assistant.</h2>
+          <p class="section-copy">V10 adds a working auth flow, a real project dashboard endpoint, and an AI assistant panel backed by the API when you configure your key.</p>
+        </div>
+
+        <div class="v10-auth-grid">
+          <article class="auth-card reveal panel-glow">
+            <span class="mini-label">CLIENT ACCESS</span>
+            <h3>Create an account or sign in</h3>
+            <div class="auth-tabs">
+              <button class="auth-tab active" data-auth-tab="login" type="button">Login</button>
+              <button class="auth-tab" data-auth-tab="register" type="button">Register</button>
+            </div>
+
+            <form id="loginForm" class="auth-form">
+              <label><span>Email</span><input type="email" name="email" placeholder="you@example.com" required></label>
+              <label><span>Password</span><input type="password" name="password" placeholder="Password" required></label>
+              <button class="btn btn-primary" type="submit">Sign in</button>
+            </form>
+
+            <form id="registerForm" class="auth-form hidden-form">
+              <label><span>Name</span><input type="text" name="name" placeholder="Your name" required></label>
+              <label><span>Email</span><input type="email" name="email" placeholder="you@example.com" required></label>
+              <label><span>Password</span><input type="password" name="password" placeholder="Create a password" required></label>
+              <button class="btn btn-primary" type="submit">Create account</button>
+            </form>
+
+            <p id="authStatus" class="auth-status">Use the backend to create a real account and unlock the dashboard.</p>
+          </article>
+
+          <article class="dashboard-card reveal panel-glow">
+            <div class="dashboard-head">
+              <div>
+                <span class="mini-label">CLIENT DASHBOARD</span>
+                <h3>Your active project space</h3>
+              </div>
+              <button class="btn btn-secondary" id="loadProjectsBtn" type="button">Load my projects</button>
+            </div>
+            <div id="projectList" class="project-list">
+              <div class="project-empty">Sign in to load real project data from the backend.</div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="v10-ai-section">
+        <div class="section-head reveal">
+          <p class="eyebrow">Real AI assistant</p>
+          <h2>Ask the studio assistant about your project, services or package fit.</h2>
+        </div>
+
+        <div class="ai-live-card reveal panel-glow">
+          <div class="ai-live-log" id="aiLog">
+            <div class="ai-line assistant">KAOS Studio Assistant is ready. Sign in, then ask about your project status, package fit or next steps.</div>
+          </div>
+          <form id="aiForm" class="ai-live-form">
+            <input id="aiInput" type="text" placeholder="Ask the assistant something..." />
+            <button class="btn btn-primary" type="submit">Send</button>
+          </form>
+        </div>
+      </section>
+
+
+      <section class="contact-section" id="contact">
+        <div class="section-head reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Start your next KAOS project.</h2>
+        </div>
+
+        <div class="contact-grid">
+          <article class="contact-card reveal panel-glow hover-lift">
+            <h3>KAOS Studio V10</h3>
+            <p>FiveM scripts, UI, integrated systems and cyber-branded showcase work designed to convert commissions and customers.</p>
+          </article>
+
+          <form class="contact-form reveal panel-glow" action="https://formspree.io/f/your-endpoint" method="POST">
+            <div class="field-row">
+              <label><span>Name</span><input type="text" placeholder="Your name" required></label>
+              <label><span>Email</span><input type="email" placeholder="you@example.com" required></label>
+            </div>
+            <div class="field-row">
+              <label><span>Framework</span><input type="text" placeholder="QBOX / OX / standalone"></label>
+              <label><span>Budget</span><input type="text" placeholder="Estimated budget"></label>
+            </div>
+            <label><span>Project details</span><textarea rows="7" placeholder="Tell KAOS what you want built." required></textarea></label>
+            <button class="btn btn-primary pulse-btn" type="submit">Send enquiry</button>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  
+  <div class="quick-actions">
+    <a href="#portfolio">Portfolio</a>
+    <a href="#store">Store</a>
+    <a href="#contact">Enquire</a>
+  </div>
+
+  <div class="modal" id="projectModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card panel-glow">
+      <button class="modal-close" type="button" aria-label="Close" data-close-modal>×</button>
+      <img class="modal-image" id="modalImage" src="" alt="" />
+      <div class="modal-copy">
+        <span class="mini-label">KAOS PREVIEW</span>
+        <h3 id="modalTitle"></h3>
+        <p id="modalCopy"></p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    window.KAOS_PORTFOLIO_IMAGES = [
+      "portfolio/Screenshot 2026-03-13 144511.png",
+      "portfolio/Screenshot 2026-03-14 042341.png",
+      "portfolio/Screenshot 2026-03-14 145156.png",
+      "portfolio/Screenshot 2026-03-14 154104.png",
+      "portfolio/Screenshot 2026-03-14 195624.png",
+      "portfolio/Screenshot 2026-03-14 214004.png",
+      "portfolio/Screenshot 2026-03-14 220238.png",
+      "portfolio/Screenshot 2026-03-14 230531.png",
+      "portfolio/Screenshot 2026-03-15 024858.png",
+      "portfolio/Screenshot 2026-03-17 142844.png",
+      "portfolio/Screenshot 2026-03-17 142855.png",
+      "portfolio/Screenshot 2026-03-17 142903.png",
+      "portfolio/Screenshot 2026-03-17 145019.png"
+    ];
+  </script>
+  <script>window.KAOS_API_BASE = "http://localhost:3000/api";</script>
+  <script src="script.js"></script>
+
+<button id="themeToggle" class="theme-toggle">☼</button>
+
+<script>
+(function(){
+  const saved = localStorage.getItem('kaos-theme');
+  if(saved==='light'){ document.documentElement.classList.add('light'); }
+})();
+</script>
+
+<!-- Analytics placeholder -->
+<script>
+console.log("KAOS Analytics Ready");
+</script>
+
+</body>
+</html>
